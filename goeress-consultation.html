@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kathy & Bruce Goeress — Buyer Consultation | House of Hoffman Team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #1B2A4A;
+  --navy-mid: #243659;
+  --gold: #C9A84C;
+  --gold-light: #D4B86A;
+  --gold-pale: #F6EDD5;
+  --white: #FFFFFF;
+  --off-white: #F8F7F4;
+  --gray-50: #F9F8F6;
+  --gray-100: #F0EEE9;
+  --gray-200: #E2DED6;
+  --gray-400: #9B9589;
+  --text: #2C2A26;
+  --text-light: #5C5853;
+  --shadow-sm: 0 1px 6px rgba(27,42,74,0.06);
+  --shadow: 0 2px 16px rgba(27,42,74,0.09);
+  --shadow-md: 0 4px 28px rgba(27,42,74,0.13);
+  --r: 8px;
+  --rl: 12px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--off-white);min-height:100vh;}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1px solid var(--gray-200);box-shadow:var(--shadow-sm);}
+.nav-inner{max-width:1160px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:32px;}
+.brand{padding:14px 0;flex-shrink:0;}
+.brand-name{font-family:'Playfair Display',serif;font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.2;letter-spacing:.01em;}
+.brand-sub{font-size:10.5px;color:var(--gold);font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-top:2px;}
+.tabs{display:flex;align-items:center;gap:2px;margin-left:auto;}
+.tab{padding:9px 16px;border:none;background:transparent;font-family:'Inter',sans-serif;font-size:13px;font-weight:500;color:#6B6560;cursor:pointer;border-radius:var(--r);transition:all .18s;white-space:nowrap;position:relative;}
+.tab::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:transparent;border-radius:2px;transition:background .18s;}
+.tab:hover{color:var(--navy);background:var(--gray-50);}
+.tab.active{color:var(--navy);font-weight:600;background:var(--gray-50);}
+.tab.active::after{background:var(--gold);}
+
+/* ── PAGES ── */
+.page{display:none;min-height:calc(100vh - 62px);}
+.page.active{display:block;}
+
+/* ── PAGE HEADER ── */
+.ph{background:var(--navy);padding:52px 28px 44px;position:relative;overflow:hidden;}
+.ph::before{content:'';position:absolute;top:-50px;right:-50px;width:300px;height:300px;border:45px solid rgba(201,168,76,.07);border-radius:50%;}
+.ph::after{content:'';position:absolute;bottom:-70px;right:140px;width:220px;height:220px;border:32px solid rgba(201,168,76,.04);border-radius:50%;}
+.ph-inner{max-width:1160px;margin:0 auto;position:relative;z-index:1;}
+.ph-eye{font-size:10.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.ph h1{font-family:'Playfair Display',serif;font-size:clamp(26px,3.8vw,40px);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:12px;}
+.ph-sub{font-size:15px;color:rgba(255,255,255,.7);font-weight:300;max-width:580px;line-height:1.65;}
+
+/* ── CONTENT ── */
+.cnt{max-width:1160px;margin:0 auto;padding:44px 28px 64px;}
+
+/* ── TYPOGRAPHY ── */
+.lbl{font-size:10.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-bottom:7px;}
+.st{font-family:'Playfair Display',serif;font-size:clamp(20px,2.8vw,28px);font-weight:700;color:var(--navy);margin-bottom:6px;line-height:1.25;}
+.su{display:inline-block;width:44px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:22px;}
+.sdesc{font-size:15px;color:var(--text-light);line-height:1.75;max-width:660px;margin-bottom:28px;}
+
+/* ── CARDS ── */
+.card{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow);padding:28px 30px;border:1px solid var(--gray-100);}
+.card-gt{border-top:3px solid var(--gold);}
+.card-nt{border-top:3px solid var(--navy);}
+
+/* ── GRID ── */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;}
+.g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:18px;}
+.gap-lg{margin-top:44px;}
+.gap-md{margin-top:28px;}
+
+/* ══ PAGE 1 WELCOME ══ */
+.agent-bar{display:flex;align-items:center;gap:18px;background:var(--white);border:1px solid var(--gray-200);border-radius:var(--rl);padding:18px 22px;box-shadow:var(--shadow-sm);margin-bottom:32px;}
+.av{width:52px;height:52px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--gold);flex-shrink:0;}
+.ai-name{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.ai-title{font-size:12.5px;color:var(--text-light);margin-top:2px;}
+.ai-phone{font-size:13.5px;font-weight:600;color:var(--gold);margin-top:3px;}
+
+.hero{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow-md);padding:44px;border-left:4px solid var(--gold);position:relative;overflow:hidden;margin-bottom:44px;}
+.hero::before{content:'\201C';position:absolute;top:-16px;right:28px;font-family:'Playfair Display',serif;font-size:160px;color:var(--gray-100);line-height:1;pointer-events:none;}
+.hero-hl{font-family:'Playfair Display',serif;font-size:clamp(18px,2.2vw,24px);font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:14px;}
+.hero-body{font-size:14.5px;color:var(--text-light);line-height:1.82;max-width:640px;}
+
+.icon-card{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow);padding:26px 22px;border:1px solid var(--gray-100);text-align:center;transition:transform .2s,box-shadow .2s;}
+.icon-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);}
+.ic-circle{width:54px;height:54px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;}
+.ic-circle svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.ic-title{font-family:'Playfair Display',serif;font-size:15.5px;font-weight:700;color:var(--navy);margin-bottom:7px;}
+.ic-desc{font-size:13px;color:var(--text-light);line-height:1.65;}
+
+/* ══ PAGE 2 MARKET ══ */
+.mcol{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--gray-100);}
+.mcol-hd{background:var(--navy);padding:18px 22px;display:flex;align-items:center;gap:12px;}
+.mcol-ico{width:34px;height:34px;background:rgba(201,168,76,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.mcol-ico svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.mcol-name{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--white);}
+.mcol-tag{font-size:11px;color:rgba(255,255,255,.58);margin-top:2px;}
+.mcol-body{padding:22px;}
+.mpt{display:flex;gap:11px;margin-bottom:13px;align-items:flex-start;}
+.mpt:last-child{margin-bottom:0;}
+.mpt-dot{width:7px;height:7px;background:var(--gold);border-radius:50%;flex-shrink:0;margin-top:7px;}
+.mpt-txt{font-size:13.5px;color:var(--text-light);line-height:1.68;}
+
+.cond-bar{background:var(--navy);border-radius:var(--rl);padding:28px 30px;position:relative;overflow:hidden;}
+.cond-bar::after{content:'';position:absolute;top:-30px;right:-30px;width:160px;height:160px;border:25px solid rgba(201,168,76,.09);border-radius:50%;}
+.cond-title{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:var(--white);margin-bottom:18px;}
+.cond-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;position:relative;z-index:1;}
+.ci{border-left:2px solid var(--gold);padding-left:14px;}
+.ci-lbl{font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.ci-txt{font-size:13px;color:rgba(255,255,255,.78);line-height:1.62;}
+
+.crit-card{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow);padding:26px 30px;border:1px solid var(--gray-100);border-top:3px solid var(--gold);}
+.crit-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);margin-bottom:18px;}
+.crit-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;}
+.crit-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--gray-100);font-size:13.5px;color:var(--text);}
+.crit-check{width:19px;height:19px;background:var(--gold-pale);border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.crit-check svg{width:9px;height:9px;stroke:var(--gold);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+
+/* ══ PAGE 3 HOME ══ */
+.prop-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.prop-item{display:flex;align-items:center;gap:9px;padding:9px 13px;background:var(--gray-50);border-radius:6px;font-size:13.5px;color:var(--text);}
+.prop-dot{width:6px;height:6px;background:var(--gold);border-radius:50%;flex-shrink:0;}
+
+.val-hl{background:linear-gradient(135deg,var(--navy) 0%,#243659 100%);border-radius:var(--rl);padding:30px;color:var(--white);text-align:center;}
+.val-range{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:8px;}
+.val-lbl{font-size:12px;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.09em;}
+.val-note{font-size:13px;color:rgba(255,255,255,.62);margin-top:10px;line-height:1.65;}
+
+.adv{background:var(--gold-pale);border:1.5px solid var(--gold);border-radius:var(--rl);padding:24px 28px;display:flex;gap:18px;align-items:flex-start;}
+.adv-ico{width:42px;height:42px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.adv-ico svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.adv-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.adv-txt{font-size:13.5px;color:var(--text-light);line-height:1.75;}
+
+/* ══ PAGE 4 PROCESS ══ */
+.step-wrap{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow);padding:6px 30px;border:1px solid var(--gray-100);margin-bottom:40px;}
+.step{display:flex;gap:22px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--gray-100);}
+.step:last-child{border-bottom:none;}
+.step-num{width:46px;height:46px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--gold);flex-shrink:0;margin-top:2px;}
+.step-body{flex:1;}
+.step-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.step-desc{font-size:13.5px;color:var(--text-light);line-height:1.75;}
+.badge{display:inline-flex;align-items:center;background:#E8F5E9;color:#2E7D32;font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:20px;margin-left:9px;vertical-align:middle;}
+
+.cred{background:var(--navy);border-radius:var(--rl);padding:34px;color:var(--white);}
+.cred-hd{text-align:center;margin-bottom:30px;}
+.cred-hd-name{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:var(--white);margin-bottom:5px;}
+.cred-hd-sub{font-size:13px;color:rgba(255,255,255,.55);}
+.cred-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.cstat{text-align:center;border-left:1px solid rgba(201,168,76,.2);padding-left:18px;}
+.cstat:first-child{border-left:none;padding-left:0;}
+.cstat-n{font-family:'Playfair Display',serif;font-size:34px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:6px;}
+.cstat-l{font-size:11.5px;color:rgba(255,255,255,.6);line-height:1.5;text-transform:uppercase;letter-spacing:.06em;}
+
+/* ══ PAGE 5 NEXT STEPS ══ */
+.nsc{background:var(--white);border-radius:var(--rl);box-shadow:var(--shadow);padding:26px 28px;border:1px solid var(--gray-100);display:flex;gap:18px;align-items:flex-start;}
+.nsc-num{width:38px;height:38px;background:var(--gold-pale);border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--navy);flex-shrink:0;}
+.nsc-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);margin-bottom:7px;}
+.nsc-txt{font-size:13.5px;color:var(--text-light);line-height:1.75;}
+
+.honest{background:var(--gray-50);border-radius:var(--rl);padding:26px 30px;border-left:4px solid var(--navy);}
+.honest-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);margin-bottom:8px;}
+.honest-txt{font-size:13.5px;color:var(--text-light);line-height:1.8;}
+
+.cta{background:var(--navy);border-radius:var(--rl);padding:40px;text-align:center;position:relative;overflow:hidden;}
+.cta::before{content:'';position:absolute;top:-50px;left:-50px;width:200px;height:200px;border:30px solid rgba(201,168,76,.07);border-radius:50%;}
+.cta::after{content:'';position:absolute;bottom:-60px;right:-40px;width:220px;height:220px;border:35px solid rgba(201,168,76,.05);border-radius:50%;}
+.cta-in{position:relative;z-index:1;}
+.cta-name{font-family:'Playfair Display',serif;font-size:27px;font-weight:700;color:var(--white);margin-bottom:4px;}
+.cta-team{font-size:13.5px;color:var(--gold);font-weight:600;margin-bottom:4px;letter-spacing:.04em;}
+.cta-brok{font-size:12.5px;color:rgba(255,255,255,.5);margin-bottom:24px;}
+.cta-div{width:44px;height:2px;background:var(--gold);margin:18px auto;border-radius:2px;}
+.cta-phone{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--gold);margin-bottom:8px;}
+.cta-zoom{font-size:14.5px;color:rgba(255,255,255,.78);font-weight:400;}
+.cta-zoom strong{color:var(--white);}
+
+/* responsive */
+@media(max-width:860px){
+  .g2,.crit-grid,.prop-grid,.g4,.cond-grid,.cred-stats{grid-template-columns:1fr 1fr;}
+  .g3{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:560px){
+  .g3,.g4,.cond-grid,.cred-stats{grid-template-columns:1fr;}
+  .tabs .tab{padding:8px 10px;font-size:11.5px;}
+  .ph{padding:34px 18px 30px;}
+  .cnt{padding:28px 18px 48px;}
+}
+
+/* ══════════════════════════════════
+   KEYFRAMES
+══════════════════════════════════ */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(28px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes slideLeft {
+  from { opacity:0; transform:translateX(-26px); }
+  to   { opacity:1; transform:translateX(0); }
+}
+@keyframes growLine {
+  from { width:0; opacity:0; }
+  to   { width:44px; opacity:1; }
+}
+@keyframes pageFade {
+  from { opacity:0; transform:translateY(10px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes floatA {
+  0%,100% { transform:translateY(0) scale(1); }
+  50%     { transform:translateY(-14px) scale(1.04); }
+}
+@keyframes floatB {
+  0%,100% { transform:translateY(0) scale(1); }
+  50%     { transform:translateY(12px) scale(1.06); }
+}
+@keyframes rippleOut {
+  from { transform:scale(0); opacity:.3; }
+  to   { transform:scale(3); opacity:0; }
+}
+@keyframes iconPop {
+  0%  { transform:scale(1); }
+  38% { transform:scale(1.18); }
+  70% { transform:scale(.95); }
+  100%{ transform:scale(1); }
+}
+@keyframes pulseRing {
+  0%   { box-shadow:0 0 0 0 rgba(201,168,76,.45); }
+  70%  { box-shadow:0 0 0 9px rgba(201,168,76,0); }
+  100% { box-shadow:0 0 0 0 rgba(201,168,76,0); }
+}
+@keyframes checkBounce {
+  0%   { transform:scale(1); }
+  45%  { transform:scale(1.3); }
+  100% { transform:scale(1); }
+}
+@keyframes shimmerBar {
+  0%   { background-position:200% center; }
+  100% { background-position:-200% center; }
+}
+
+/* ══════════════════════════════════
+   PAGE TRANSITIONS
+══════════════════════════════════ */
+.page.active { animation:pageFade .38s cubic-bezier(.22,1,.36,1) both; }
+
+/* ══════════════════════════════════
+   HEADER FLOATING CIRCLES
+══════════════════════════════════ */
+.ph::before { animation:floatA 9s ease-in-out infinite; }
+.ph::after  { animation:floatB 12s ease-in-out infinite 1.5s; }
+
+/* ══════════════════════════════════
+   REVEAL SYSTEM
+   animation-play-state:paused until
+   .vis is added by IntersectionObserver
+══════════════════════════════════ */
+.rv {
+  animation-name:fadeUp;
+  animation-duration:.58s;
+  animation-timing-function:cubic-bezier(.22,1,.36,1);
+  animation-fill-mode:both;
+  animation-play-state:paused;
+}
+.rv.rl  { animation-name:slideLeft; }
+.rv.vis { animation-play-state:running; }
+/* special: gold underline grows instead of fading up */
+.su.rv  { animation-name:growLine; animation-duration:.5s; animation-delay:.08s; }
+
+/* ══════════════════════════════════
+   HOVER — ICON CARDS
+══════════════════════════════════ */
+.icon-card {
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  border:1px solid var(--gray-100);
+}
+.icon-card:hover {
+  transform:translateY(-7px) scale(1.01);
+  box-shadow:0 10px 34px rgba(27,42,74,.15);
+  border-color:var(--gold-pale);
+}
+.icon-card:hover .ic-circle {
+  animation:iconPop .4s ease forwards;
+  box-shadow:0 0 0 6px var(--gold-pale);
+}
+.icon-card:active { transform:translateY(-2px) scale(.98); transition-duration:.08s; }
+.ic-circle { transition:box-shadow .22s ease; }
+
+/* ══════════════════════════════════
+   HOVER — GENERIC CARDS
+══════════════════════════════════ */
+.card { transition:transform .2s ease, box-shadow .2s ease; }
+.card:hover { transform:translateY(-3px); box-shadow:0 8px 30px rgba(27,42,74,.13); }
+.card:active { transform:scale(.99); transition-duration:.08s; }
+
+/* ══════════════════════════════════
+   HOVER — MARKET COLUMNS
+══════════════════════════════════ */
+.mcol { transition:transform .22s ease, box-shadow .22s ease; }
+.mcol:hover { transform:translateY(-5px); box-shadow:0 10px 34px rgba(27,42,74,.14); }
+
+/* ══════════════════════════════════
+   HOVER — PROCESS STEPS
+══════════════════════════════════ */
+.step { transition:background .18s ease; border-radius:var(--r); }
+.step:hover { background:var(--gray-50); }
+.step-num { transition:box-shadow .2s ease; }
+.step:hover .step-num { box-shadow:0 0 0 6px var(--gold-pale); }
+
+/* ══════════════════════════════════
+   HOVER — NEXT STEP CARDS
+══════════════════════════════════ */
+.nsc { transition:transform .2s ease, box-shadow .2s ease; }
+.nsc:hover { transform:translateY(-3px); box-shadow:0 8px 30px rgba(27,42,74,.13); }
+.nsc-num { transition:background .18s ease, border-color .18s ease; }
+.nsc:hover .nsc-num { animation:pulseRing .65s ease; background:var(--gold-pale); }
+
+/* ══════════════════════════════════
+   HOVER — CRITERIA ITEMS
+══════════════════════════════════ */
+.crit-item {
+  transition:background .15s ease, padding-left .15s ease;
+  border-radius:5px;
+  padding-left:4px;
+  margin:0 -4px;
+}
+.crit-item:hover { background:var(--gold-pale); padding-left:10px; }
+.crit-check { transition:background .15s ease, border-color .15s ease; }
+.crit-check svg { transition:stroke .15s ease; }
+.crit-item:hover .crit-check { background:var(--gold); border-color:var(--gold); animation:checkBounce .32s ease; }
+.crit-item:hover .crit-check svg { stroke:#fff; }
+
+/* ══════════════════════════════════
+   HOVER — ADVANTAGE BANNER
+══════════════════════════════════ */
+.adv { transition:transform .2s ease, box-shadow .2s ease; }
+.adv:hover { transform:translateY(-3px); box-shadow:0 8px 28px rgba(201,168,76,.22); }
+.adv-ico { transition:box-shadow .2s ease; }
+.adv:hover .adv-ico { box-shadow:0 0 0 6px rgba(201,168,76,.16); }
+
+/* ══════════════════════════════════
+   HOVER — VALUE HIGHLIGHT
+══════════════════════════════════ */
+.val-hl { transition:transform .2s ease, box-shadow .2s ease; }
+.val-hl:hover { transform:translateY(-3px); box-shadow:0 10px 30px rgba(27,42,74,.24); }
+
+/* ══════════════════════════════════
+   HOVER — CRED STATS
+══════════════════════════════════ */
+.cstat { transition:transform .2s ease; cursor:default; }
+.cstat:hover { transform:translateY(-5px); }
+.cstat-n { transition:color .2s ease; }
+.cstat:hover .cstat-n { color:var(--gold-light); }
+
+/* ══════════════════════════════════
+   HOVER — HONEST NOTE
+══════════════════════════════════ */
+.honest { transition:border-left-color .2s ease, box-shadow .2s ease; }
+.honest:hover { border-left-color:var(--gold); box-shadow:var(--shadow); }
+
+/* ══════════════════════════════════
+   HOVER — MARKET BULLET POINTS
+══════════════════════════════════ */
+.mpt { transition:transform .15s ease; }
+.mpt:hover { transform:translateX(4px); }
+.mpt-dot { transition:background .15s ease; }
+.mpt:hover .mpt-dot { background:var(--navy); }
+
+/* ══════════════════════════════════
+   HOVER — PROPERTY ITEMS
+══════════════════════════════════ */
+.prop-item { transition:background .15s ease, transform .15s ease; }
+.prop-item:hover { background:var(--gold-pale); transform:translateX(4px); }
+
+/* ══════════════════════════════════
+   HOVER — CONDITION ITEMS
+══════════════════════════════════ */
+.ci { transition:border-left-color .18s ease; }
+.ci:hover { border-left-color:var(--gold-light); }
+.ci:hover .ci-lbl { opacity:.85; transition:opacity .18s ease; }
+
+/* ══════════════════════════════════
+   CLICK — TAB PRESS
+══════════════════════════════════ */
+.tab:active { transform:scale(.94); transition-duration:.08s; }
+
+/* ══════════════════════════════════
+   CLICK — CTA RIPPLE
+══════════════════════════════════ */
+.cta { overflow:hidden; }
+.ripple-el {
+  position:absolute;
+  border-radius:50%;
+  background:rgba(201,168,76,.22);
+  pointer-events:none;
+  animation:rippleOut .75s ease-out forwards;
+  transform-origin:center;
+}
+
+/* ══════════════════════════════════
+   BRAND NAV SHIMMER ON HOVER
+══════════════════════════════════ */
+.brand { cursor:default; }
+.brand-name {
+  background:linear-gradient(90deg, var(--navy) 0%, var(--navy) 40%, #4a6fa5 50%, var(--navy) 60%, var(--navy) 100%);
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  transition:background-position .5s ease;
+}
+.brand:hover .brand-name { background-position:-50% center; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <div class="brand-name">House of Hoffman Team</div>
+      <div class="brand-sub">Hunt Real Estate ERA &nbsp;·&nbsp; Williamsville</div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" onclick="show('welcome',this)">Welcome</button>
+      <button class="tab" onclick="show('market',this)">Your Market</button>
+      <button class="tab" onclick="show('home',this)">Your Home</button>
+      <button class="tab" onclick="show('process',this)">The Process</button>
+      <button class="tab" onclick="show('next',this)">After Today</button>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════
+     PAGE 1 · WELCOME
+═══════════════════════════════ -->
+<div id="p-welcome" class="page active">
+
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="ph-eye">Buyer Consultation &nbsp;·&nbsp; Kathy &amp; Bruce Goeress</div>
+      <h1>Finding Your Perfect Home<br>in West Seneca &amp; Orchard Park</h1>
+      <div class="ph-sub">A personalized consultation built around your specific criteria — not a template. Every page of this presentation was written specifically for you.</div>
+    </div>
+  </div>
+
+  <div class="cnt">
+
+    <div class="agent-bar">
+      <div class="av">JM</div>
+      <div>
+        <div class="ai-name">Jake Mattoon</div>
+        <div class="ai-title">House of Hoffman Team &nbsp;|&nbsp; Hunt Real Estate ERA, Williamsville</div>
+        <div class="ai-phone">716-910-1069</div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="hero-hl">Kathy and Bruce — this was built for you, not pulled from a template.</div>
+      <div class="hero-body">Between the two of you, you've owned and built nine homes. Kathy spent years as a licensed agent in South Carolina. You know how this process works, you know what questions to ask, and you've made it clear: you will not move unless the home is genuinely right. That is exactly the kind of client I work best with.<br><br>My role in this process is not to show you everything on the market. It's to filter the market aggressively enough that when I reach out, you already know it's worth your time. You will not hear from me about homes that don't fit. You will hear from me when something real shows up.</div>
+    </div>
+
+    <div class="lbl">How We Work Together</div>
+    <div class="st">Four Things You Can Count On</div>
+    <div class="su"></div>
+
+    <div class="g4">
+      <div class="icon-card">
+        <div class="ic-circle">
+          <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <div class="ic-title">We Listen First</div>
+        <div class="ic-desc">Your criteria are locked before a single listing is pulled. No guessing, no generic searches, no wasted showings.</div>
+      </div>
+      <div class="icon-card">
+        <div class="ic-circle">
+          <svg viewBox="0 0 24 24"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+        </div>
+        <div class="ic-title">We Filter Ruthlessly</div>
+        <div class="ic-desc">Every home is screened against your exact criteria before it reaches you. You only see what genuinely qualifies.</div>
+      </div>
+      <div class="icon-card">
+        <div class="ic-circle">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+        </div>
+        <div class="ic-title">We Move When You're Ready</div>
+        <div class="ic-desc">No pressure, no manufactured urgency. Your timeline is your own. When the right home appears, we're prepared to act decisively and cleanly.</div>
+      </div>
+      <div class="icon-card">
+        <div class="ic-circle">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="ic-title">We Handle Everything</div>
+        <div class="ic-desc">2,725+ closed transactions. Negotiation, inspections, coordination, close — fully managed. You focus on the decision. We handle the rest.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════
+     PAGE 2 · MARKET OVERVIEW
+═══════════════════════════════ -->
+<div id="p-market" class="page">
+
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="ph-eye">Market Overview &nbsp;·&nbsp; West Seneca &amp; Orchard Park</div>
+      <h1>Your Target Market</h1>
+      <div class="ph-sub">Two well-suited communities with strong patio home and 55+ inventory — and important differences worth knowing before you decide where to focus.</div>
+    </div>
+  </div>
+
+  <div class="cnt">
+
+    <div class="g2" style="margin-bottom:38px;">
+      <div class="mcol">
+        <div class="mcol-hd">
+          <div class="mcol-ico">
+            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div>
+            <div class="mcol-name">West Seneca</div>
+            <div class="mcol-tag">Established · Value-Forward · Strong Patio Inventory</div>
+          </div>
+        </div>
+        <div class="mcol-body">
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Established suburb with one of the stronger patio home and condo inventories in the region — more options at your price points than most comparable communities.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Better value per square foot than Clarence, East Amherst, or Lancaster. You get more home for the money without sacrificing neighborhood character.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Less competitive than the northern suburbs, meaning homes don't disappear in 48 hours the way they do in Clarence. That said, quality move-in ready patio homes still move fast when priced right.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Several active 55+ communities and well-maintained patio neighborhoods with legitimate HOA structures — not just a maintenance fee with no upside.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Familiar geography, close to family, and a market where your financial position as buyers is a genuine competitive advantage.</div></div>
+        </div>
+      </div>
+
+      <div class="mcol">
+        <div class="mcol-hd">
+          <div class="mcol-ico">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div class="mcol-name">Orchard Park</div>
+            <div class="mcol-tag">Upscale · New Construction · Community-Oriented</div>
+          </div>
+        </div>
+        <div class="mcol-body">
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">More upscale overall, with higher average price points — but the premium reflects real quality in construction, community character, and amenity level, not just zip code prestige.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Strong new and newer construction inventory, including quality patio communities from builders other than Morano. If move-in ready new construction is the goal, Orchard Park has some of the best current options.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Competitive, but not the frenzied pace of northern suburbs. Homes in your range receive strong interest but rarely turn into blind overbid situations.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Excellent 55+ and patio home availability, including established communities with real character — not brand new subdivisions still finding their footing.</div></div>
+          <div class="mpt"><div class="mpt-dot"></div><div class="mpt-txt">Strong community identity, well-regarded school district (relevant for long-term resale value), and a neighborhood culture that attracts discerning buyers.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cond-bar" style="margin-bottom:38px;">
+      <div class="cond-title">Current Market Conditions — What You Need to Know</div>
+      <div class="cond-grid">
+        <div class="ci">
+          <div class="ci-lbl">Seller's Market</div>
+          <div class="ci-txt">Both communities remain seller's markets for desirable, move-in ready homes. Quality properties priced correctly are not sitting. Days-on-market for the right patio home is measured in days, not weeks.</div>
+        </div>
+        <div class="ci">
+          <div class="ci-lbl">Patio Homes Move Fast</div>
+          <div class="ci-txt">Open house Saturday, under contract Tuesday is genuinely common in this segment. When something fits your criteria, you need to be positioned to move — not starting to think about it.</div>
+        </div>
+        <div class="ci">
+          <div class="ci-lbl">Your Price Range Is Active</div>
+          <div class="ci-txt">The $400K–$650K range sees real, qualified competition. Homes matching your specific criteria — basement, first-floor laundry, 3 bed, move-in ready — are rare, which is exactly why being connected to a well-networked local agent matters.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lbl">Your Criteria at a Glance</div>
+    <div class="st">What You're Looking For</div>
+    <div class="su"></div>
+
+    <div class="crit-card">
+      <div class="crit-title">Non-Negotiables &amp; Strong Preferences</div>
+      <div class="crit-grid">
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>West Seneca or Orchard Park only</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>Patio home or 55+ adult community</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>Minimum 3 bedrooms, 2.5 baths</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>Approximately 2,100–2,400 sq ft</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>Basement required</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>First-floor laundry required</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>Move-in ready or quality new construction</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>Small, low-maintenance yard preferred</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>HOA acceptable if amenities genuinely justify it</div>
+        <div class="crit-item"><div class="crit-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>No Morano new construction</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════
+     PAGE 3 · LANCASTER HOME
+═══════════════════════════════ -->
+<div id="p-home" class="page">
+
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="ph-eye">Your Current Home &nbsp;·&nbsp; Lancaster, NY</div>
+      <h1>22 Magram Lane: What It's Worth &amp; What to Expect</h1>
+      <div class="ph-sub">A realistic look at the selling side — because understanding where you're coming from shapes everything about where you can go.</div>
+    </div>
+  </div>
+
+  <div class="cnt">
+
+    <div class="g2" style="align-items:start;margin-bottom:36px;">
+      <div class="card card-nt">
+        <div style="font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:var(--navy);margin-bottom:4px;">22 Magram Lane, Lancaster</div>
+        <div style="font-size:12.5px;color:var(--text-light);margin-bottom:18px;">Morano-Built &nbsp;·&nbsp; 10 Years Old &nbsp;·&nbsp; Fully Upgraded &amp; Move-In Ready</div>
+        <div class="prop-grid">
+          <div class="prop-item"><div class="prop-dot"></div>2,100+ sq ft main living area</div>
+          <div class="prop-item"><div class="prop-dot"></div>~300 sq ft heated enclosed porch</div>
+          <div class="prop-item"><div class="prop-dot"></div>3 bedrooms</div>
+          <div class="prop-item"><div class="prop-dot"></div>Hardwood floors throughout</div>
+          <div class="prop-item"><div class="prop-dot"></div>Recently updated carpeting</div>
+          <div class="prop-item"><div class="prop-dot"></div>Plantation shutters, all windows</div>
+          <div class="prop-item"><div class="prop-dot"></div>California Closets</div>
+          <div class="prop-item"><div class="prop-dot"></div>Apollo garage floor finish</div>
+          <div class="prop-item"><div class="prop-dot"></div>Updated tiled bathrooms</div>
+          <div class="prop-item"><div class="prop-dot"></div>Professional landscaping</div>
+          <div class="prop-item"><div class="prop-dot"></div>Fully fenced yard</div>
+          <div class="prop-item"><div class="prop-dot"></div>Regularly maintained HVAC</div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="val-hl">
+          <div class="val-lbl">Estimated Market Value Range</div>
+          <div class="val-range">$580K – $620K+</div>
+          <div class="val-note">Comparable homes on and near Magram Lane are selling in the high $500s. Your upgrades — the enclosed heated porch, California Closets, updated bathrooms, Apollo floor, plantation shutters, and professional landscaping — push the ceiling well into the $600s range for qualified buyers who understand what they're seeing.</div>
+        </div>
+        <div class="card" style="padding:20px 24px;">
+          <div style="font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--navy);margin-bottom:7px;">A Note on the Neighborhood</div>
+          <div style="font-size:13.5px;color:var(--text-light);line-height:1.75;">A neighbor's smaller home on the same street sold nearly immediately after listing. That is the signal the Lancaster market is sending right now. A fully upgraded, move-in ready home like yours — priced correctly — does not sit. The comp picture below is a strong starting point, and a walkthrough of the home today will sharpen it further if you'd like to go through it together.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lbl">Selling Strategy</div>
+    <div class="st">Three Principles for Getting This Right</div>
+    <div class="su"></div>
+
+    <div class="g3" style="margin-bottom:36px;">
+      <div class="card card-gt">
+        <div style="font-family:'Playfair Display',serif;font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:9px;">Price It Right From Day One</div>
+        <div style="font-size:13.5px;color:var(--text-light);line-height:1.75;">The Lancaster market rewards accurate pricing, not optimistic pricing. A home priced correctly generates competition — and competition generates results. Kathy understands this better than most. The goal is to earn the number, not to negotiate down to it.</div>
+      </div>
+      <div class="card card-gt">
+        <div style="font-family:'Playfair Display',serif;font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:9px;">Presentation Is Already Done</div>
+        <div style="font-size:13.5px;color:var(--text-light);line-height:1.75;">This home is move-in ready in a way that most listings are not. The plantation shutters, the Apollo floor, the California Closets — these are not things buyers have to imagine. They're already there. That is rare, and buyers in this range notice it immediately.</div>
+      </div>
+      <div class="card card-gt">
+        <div style="font-family:'Playfair Display',serif;font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:9px;">Timing Is Yours to Control</div>
+        <div style="font-size:13.5px;color:var(--text-light);line-height:1.75;">You are in no rush. If the right home on the buy side hasn't appeared yet, there is no reason to list. If it does appear, your financial strength means you can move first and list after — on your terms, not the market's.</div>
+      </div>
+    </div>
+
+    <div class="adv">
+      <div class="adv-ico">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div>
+        <div class="adv-title">Your Competitive Advantage as Buyers</div>
+        <div class="adv-txt">With 800+ credit scores, substantial existing equity, and the financial ability to purchase before selling, you can make a non-contingent offer in a market that strongly rewards exactly that. A clean offer with no sale contingency is significantly more competitive than a higher offer tied to an unsold home. Sellers notice it. Listing agents counsel their clients on it. In a multiple-offer situation, it often tips the scales. When the right home appears, you are positioned to act without hesitation — and that is a meaningful edge.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════
+     PAGE 4 · PROCESS
+═══════════════════════════════ -->
+<div id="p-process" class="page">
+
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="ph-eye">How We Work &nbsp;·&nbsp; Built Around Your Standards</div>
+      <h1>How We Find Your Needle in the Haystack</h1>
+      <div class="ph-sub">The six-step process for buyers who have high standards, specific criteria, and no interest in wasting time on homes that don't fit.</div>
+    </div>
+  </div>
+
+  <div class="cnt">
+
+    <div class="step-wrap">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">Criteria Lock <span class="badge">&#10003; Complete</span></div>
+          <div class="step-desc">Done — confirmed during today's consultation. West Seneca or Orchard Park, patio or 55+ community, 3 bed and 2.5 bath minimum, 2,100–2,400 sq ft, basement, first-floor laundry, move-in ready or quality new construction, small yard, no Morano new builds. This is the filter every listing gets run through before it ever reaches you.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">Market Monitoring</div>
+          <div class="step-desc">Jake watches West Seneca and Orchard Park daily — not just price-range searches, but specifically patio home and 55+ listings that check the boxes you've set. MLS alerts are configured. Agent-to-agent network is active. Coming-soon inventory gets surfaced before it hits public searches. You will not miss the right home because it moved too fast.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">Pre-Screening</div>
+          <div class="step-desc">Every home that hits the criteria filter gets reviewed before it ever reaches you. Photos, available disclosures, neighborhood context, HOA documents where applicable. Anything that fails — wrong location, no basement, no first-floor laundry, HOA with no real value, builder you've ruled out — is eliminated before it reaches your inbox. You are not being sent listings to sort through. You are receiving a curated shortlist.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <div class="step-title">You Get the Call</div>
+          <div class="step-desc">When something real appears — something that genuinely fits — Jake reaches out directly with full details and a candid read on whether it's worth your time. No generic listing blasts. No "thought you might like this." A direct conversation: here is what came on, here is why it's worth your attention, here is what I know about the home and the community. Then you decide.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <div class="step-title">Move With Confidence</div>
+          <div class="step-desc">Because of your financial position — 800+ credit, existing equity, the ability to purchase without a sale contingency — you can act decisively when the right home appears. In a market where quality patio homes can go under contract in 72 hours, that ability is not a small thing. When you say yes, we move. No scrambling, no waiting on contingencies, no leverage lost.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">6</div>
+        <div class="step-body">
+          <div class="step-title">Negotiation &amp; Close</div>
+          <div class="step-desc">The House of Hoffman Team has closed 2,725+ transactions across Western New York. Negotiation, inspection management, attorney coordination, title, lender communication — all of it is managed. Kathy, with your background in the business, you already know what a well-run transaction feels like. That is exactly what this team delivers.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lbl">The Team Behind the Work</div>
+    <div class="st">House of Hoffman Team at Hunt Real Estate ERA</div>
+    <div class="su"></div>
+
+    <div class="cred">
+      <div class="cred-hd">
+        <div class="cred-hd-name">House of Hoffman Team at Hunt Real Estate ERA</div>
+        <div class="cred-hd-sub">Serving Western New York Since 1985 &nbsp;·&nbsp; Williamsville Office</div>
+      </div>
+      <div class="cred-stats">
+        <div class="cstat">
+          <div class="cstat-n">2,725+</div>
+          <div class="cstat-l">Closed Transactions</div>
+        </div>
+        <div class="cstat">
+          <div class="cstat-n">Top 1%</div>
+          <div class="cstat-l">In the Industry Nationally</div>
+        </div>
+        <div class="cstat">
+          <div class="cstat-n">#1</div>
+          <div class="cstat-l">Hunt Real Estate Closed Volume — Multiple Years</div>
+        </div>
+        <div class="cstat">
+          <div class="cstat-n">40+</div>
+          <div class="cstat-l">Years Serving Western New York</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════
+     PAGE 5 · NEXT STEPS
+═══════════════════════════════ -->
+<div id="p-next" class="page">
+
+  <div class="ph">
+    <div class="ph-inner">
+      <div class="ph-eye">Where We Go From Here</div>
+      <h1>What Happens After Today</h1>
+      <div class="ph-sub">No pressure, no manufactured urgency. Here is exactly how the process moves forward — on your timeline, not the market's.</div>
+    </div>
+  </div>
+
+  <div class="cnt">
+
+    <div class="lbl">Jake's Commitments</div>
+    <div class="st">What You Can Expect From This Point Forward</div>
+    <div class="su"></div>
+
+    <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:44px;">
+      <div class="nsc">
+        <div class="nsc-num">1</div>
+        <div>
+          <div class="nsc-title">Daily Market Watch — West Seneca &amp; Orchard Park</div>
+          <div class="nsc-txt">Jake monitors new listings, price changes, and coming-soon inventory in both target communities every day, filtered specifically against your criteria. You are not signed up for a generic MLS alert. You will only hear from Jake when something real appears — a home that actually passes the filter.</div>
+        </div>
+      </div>
+      <div class="nsc">
+        <div class="nsc-num">2</div>
+        <div>
+          <div class="nsc-title">No Junk in Your Inbox</div>
+          <div class="nsc-txt">You will not receive listings that don't fit. No "just in case" emails, no homes that are close but not quite right. If Jake reaches out, it's because something legitimate surfaced. That's the standard, and it applies from today forward.</div>
+        </div>
+      </div>
+      <div class="nsc">
+        <div class="nsc-num">3</div>
+        <div>
+          <div class="nsc-title">When the Right Home Appears, You're the First Call</div>
+          <div class="nsc-txt">Quality patio homes in your range can go from listed to under contract in 72 hours. Jake's agent network includes access to off-market and coming-soon inventory that never hits Zillow. When something fits, you will hear about it immediately — with full details, candid context, and enough information to make a real decision, not a rushed one.</div>
+        </div>
+      </div>
+      <div class="nsc">
+        <div class="nsc-num">4</div>
+        <div>
+          <div class="nsc-title">Selling Side — Ready When You Are</div>
+          <div class="nsc-txt">Jake has the comp data for 22 Magram Lane and is ready to walk through the full pricing picture whenever you want that conversation. No pressure to list before the right home on the buy side materializes. The sequence is yours to set — buy first if something appears, or list when you're ready. Either way, the groundwork is already laid.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="honest" style="margin-bottom:36px;">
+      <div class="honest-title">The Honest Version of What Comes Next</div>
+      <div class="honest-txt">If the right home doesn't exist in the market right now, nothing happens — and that is completely fine. There is no pressure to act, no urgency manufactured to create momentum, and no timeline you are on except your own. Jake stays in active orbit: watching the market, keeping you informed, and reaching out only when something genuinely fits. If that's six weeks from now, that's six weeks from now. If it's six months, same answer. When the needle surfaces in the haystack, you will be the first to know.</div>
+    </div>
+
+    <div class="cta">
+      <div class="cta-in">
+        <div class="cta-name">Jake Mattoon</div>
+        <div class="cta-team">House of Hoffman Team</div>
+        <div class="cta-brok">Hunt Real Estate ERA &nbsp;·&nbsp; Williamsville Office</div>
+        <div class="cta-div"></div>
+        <div class="cta-phone">716-910-1069</div>
+        <div class="cta-zoom">Ready to find your needle in the haystack.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<script>
+/* ═══════════════════════════════════════════════════
+   PAGE SWITCHING
+═══════════════════════════════════════════════════ */
+function show(id, btn) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  const page = document.getElementById('p-' + id);
+  page.classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  // Small delay so display:block is painted before we start observing
+  setTimeout(() => setupPageReveals(page), 40);
+}
+
+/* ═══════════════════════════════════════════════════
+   SCROLL REVEAL — INTERSECTION OBSERVER
+═══════════════════════════════════════════════════ */
+const REVEAL_TARGETS = [
+  { sel: '.agent-bar' },
+  { sel: '.hero' },
+  { sel: '.icon-card', stagger: true },
+  { sel: '.mcol',      stagger: true },
+  { sel: '.crit-card' },
+  { sel: '.cond-bar' },
+  { sel: '.val-hl' },
+  { sel: '.adv' },
+  { sel: '.honest' },
+  { sel: '.cta' },
+  { sel: '.cred' },
+  { sel: '.card',      stagger: true },
+  { sel: '.step',      dir: 'rl', stagger: true },
+  { sel: '.nsc',       dir: 'rl', stagger: true },
+  { sel: '.lbl' },
+  { sel: '.st' },
+  { sel: '.su' },
+];
+
+const ioReveal = new IntersectionObserver((entries) => {
+  entries.forEach(({ isIntersecting, target: el }) => {
+    if (!isIntersecting) return;
+    el.classList.add('vis');
+    // After animation, remove reveal classes so hover transforms work cleanly
+    el.addEventListener('animationend', () => {
+      el.classList.remove('rv', 'rl', 'vis');
+      el.style.animationDelay = '';
+    }, { once: true });
+    ioReveal.unobserve(el);
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -20px 0px' });
+
+function setupPageReveals(page) {
+  // Clean up any leftover state from previous visit
+  page.querySelectorAll('.rv, .vis').forEach(el => {
+    el.classList.remove('rv', 'rl', 'vis');
+    el.style.animationDelay = '';
+    ioReveal.unobserve(el);
+  });
+
+  const seen   = new Set();
+  const toObs  = [];
+
+  REVEAL_TARGETS.forEach(({ sel, dir, stagger }) => {
+    const parentCounter = new Map();
+
+    page.querySelectorAll(sel).forEach(el => {
+      if (seen.has(el)) return;
+      seen.add(el);
+
+      el.classList.add('rv');
+      if (dir) el.classList.add(dir);
+
+      if (stagger) {
+        const p   = el.parentElement;
+        const idx = parentCounter.get(p) ?? 0;
+        parentCounter.set(p, idx + 1);
+        if (idx > 0) el.style.animationDelay = (idx * 0.1) + 's';
+      }
+
+      toObs.push(el);
+    });
+  });
+
+  // Two animation frames: first to apply opacity:0, second to start observing
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    toObs.forEach(el => ioReveal.observe(el));
+  }));
+}
+
+/* ═══════════════════════════════════════════════════
+   STAT COUNTER ANIMATION
+═══════════════════════════════════════════════════ */
+const ioCount = new IntersectionObserver((entries) => {
+  entries.forEach(({ isIntersecting, target: el }) => {
+    if (!isIntersecting) return;
+    ioCount.unobserve(el);
+
+    const orig  = el.textContent.trim();
+    const match = orig.match(/[\d,]+/);
+    if (!match) return;
+
+    const target = parseInt(match[0].replace(/,/g, ''), 10);
+    const pre    = orig.slice(0, orig.indexOf(match[0]));
+    const suf    = orig.slice(orig.indexOf(match[0]) + match[0].length);
+    const dur    = 1300;
+    let t0       = null;
+
+    function tick(ts) {
+      if (t0 === null) t0 = ts;
+      const progress = Math.min((ts - t0) / dur, 1);
+      const eased    = 1 - Math.pow(1 - progress, 3); // ease-out cubic
+      el.textContent = pre + Math.round(eased * target).toLocaleString() + suf;
+      if (progress < 1) requestAnimationFrame(tick);
+      else el.textContent = orig; // snap to exact original string
+    }
+    requestAnimationFrame(tick);
+  });
+}, { threshold: 0.6 });
+
+/* ═══════════════════════════════════════════════════
+   CTA BLOCK — CLICK RIPPLE
+═══════════════════════════════════════════════════ */
+document.addEventListener('click', e => {
+  const cta = e.target.closest('.cta');
+  if (!cta) return;
+  const rect = cta.getBoundingClientRect();
+  const size = Math.max(rect.width, rect.height) * 2;
+  const rip  = document.createElement('span');
+  rip.className = 'ripple-el';
+  rip.style.cssText =
+    `width:${size}px;height:${size}px;` +
+    `left:${e.clientX - rect.left - size / 2}px;` +
+    `top:${e.clientY - rect.top  - size / 2}px;`;
+  cta.appendChild(rip);
+  setTimeout(() => rip.remove(), 850);
+});
+
+/* ═══════════════════════════════════════════════════
+   INIT ON LOAD
+═══════════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded', () => {
+  // Stat counters — observe all (they live on the process page)
+  document.querySelectorAll('.cstat-n').forEach(el => ioCount.observe(el));
+
+  // Reveal initial active page
+  const activePage = document.querySelector('.page.active');
+  if (activePage) {
+    // One rAF so the page is rendered before we begin
+    requestAnimationFrame(() => setupPageReveals(activePage));
+  }
+});
+</script>
+</body>
+</html>
